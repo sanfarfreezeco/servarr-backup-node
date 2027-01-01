@@ -1,0 +1,117 @@
+:root {
+    --menu-bg: #f3f3f3;
+    --menu-btn: transparent;
+    --menu-btn-focus: #00000006;
+    --menu-btn-hover: #00000009;
+    --menu-btn-win-ctrl-close-active: #c42b1ce6;
+    --menu-btn-win-ctrl-close-hover: #c42b1cff;
+    --menu-dropd-shadow: #00000024;
+    --menu-dropd-outline: #0000000f;
+    --menu-txt: #000000e4;
+}
+
+#menubar {
+    background-color: var(--menu-bg);
+    display: flex;
+    height: 48px;
+    justify-content: space-between;
+    user-select: none;
+    -webkit-app-region: drag;
+}
+
+#app-menus {
+    display: flex;
+    height: 40px;
+    padding: 4px;
+}
+
+#app-menus .menubar-btn-div {
+    padding: 5px;
+}
+
+#app-menus .menubar-btn {
+    background: var(--menu-btn);
+    border: none;
+    border-radius: 3px;
+    color: var(--menu-txt);
+    font-size: 14px;
+    line-height: 20px;
+    padding: 4px 11px 6px;
+    text-align: center;
+    -webkit-app-region: no-drag;
+}
+
+#app-menus .menubar-btn:hover {
+    background-color: var(--menu-btn-hover);
+}
+
+#app-menus .menubar-btn:focus {
+    background-color: var(--menu-btn-focus);
+}
+
+#win-ctrl .win-ctrl-btn {
+    background: var(--menu-btn);
+    border: none;
+    color: var(--menu-txt);
+    font-family: 'Segoe Fluent Icons';
+    font-size: 10px;
+    height: 48px;
+    text-align: center;
+    width: 48px;
+    -webkit-app-region: no-drag;
+}
+
+#win-ctrl .win-ctrl-btn:hover {
+    background-color: var(--menu-btn-hover);
+}
+
+#win-ctrl .win-ctrl-btn:active {
+    background-color: var(--menu-btn-focus);
+}
+
+#win-ctrl #win-ctrl-btn-close:hover {
+    background-color: var(--menu-btn-win-ctrl-close-hover);
+    color: #ffffffff;
+}
+
+#win-ctrl #win-ctrl-btn-close:active {
+    background-color: var(--menu-btn-win-ctrl-close-active);
+    color: #ffffffff;
+}
+
+#menu-dropdown {
+    background-color: var(--menu-bg);
+    border-radius: 8px;
+    box-shadow: 0 8px 16px var(--menu-dropd-shadow);
+    min-width: 280px;
+    outline: 1px solid var(--menu-dropd-outline);
+    padding: 2px 0;
+    position: fixed;
+    -webkit-app-region: no-drag;
+}
+
+#menu-dropdown .menu-item {
+    background-color: var(--menu-btn);
+    border: none;
+    border-radius: 3px;
+    color: var(--menu-txt);
+    font-size: 14px;
+    height: 100%;
+    line-height: 20px;
+    padding: 0 11px;
+    text-align: start;
+    width: 100%;
+}
+
+#menu-dropdown .menu-item:hover {
+    background-color: var(--menu-btn-hover);
+}
+
+#menu-dropdown .menu-item:focus {
+    background-color: var(--menu-btn-focus);
+}
+
+#menu-dropdown .menu-item-div {
+    height: calc(40px - (3px * 2));
+    padding: 3px 5px;
+}

@@ -2,4 +2,4 @@
 /.vscode/
 /backups/
 /node_modules/
-/.env
+/*.env*

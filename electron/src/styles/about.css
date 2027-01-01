@@ -1,0 +1,33 @@
+:root {
+    --menu-btn-win-ctrl-close-active: #c42b1ce6;
+    --menu-btn-win-ctrl-close-hover: #c42b1cff;
+}
+
+#window {
+    background-color: yellow;
+}
+
+#win-ctrl-btn-close {
+    background: transparent;
+    border: none;
+    border-radius: 0 7px 0 0;
+    color: var(--menu-txt);
+    font-family: 'Segoe Fluent Icons';
+    font-size: 10px;
+    height: 48px;
+    position: fixed;
+    right: 0;
+    text-align: center;
+    top: 0;
+    width: 48px;
+}
+
+#win-ctrl-btn-close:hover {
+    background-color: var(--menu-btn-win-ctrl-close-hover);
+    color: #ffffffff;
+}
+
+#win-ctrl-btn-close:active {
+    background-color: var(--menu-btn-win-ctrl-close-active);
+    color: #ffffffff;
+}

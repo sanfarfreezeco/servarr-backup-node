@@ -1,0 +1,121 @@
+@font-face {
+    font-family: 'Segoe UI';
+    src: url('../fonts/segoeui-vf/SegoeUI-VF.woff2');
+}
+
+@font-face {
+    font-family: 'Segoe Fluent Icons';
+    src: url('../fonts/segoe-fluent-icons/Segoe-Fluent-Icons.woff2');
+}
+
+:root {
+    --window-bg: #ffffff;
+    --window-bg2: aqua;
+    --input-txt-border: #0000000f;
+    --input-txt-border-bottom: #00000072;
+    --input-txt-border-bottom-sel: #005fb8ff;
+}
+
+* {
+    font-family: 'Segoe UI';
+}
+
+html,
+body {
+    background-color: transparent;
+    margin: 0;
+}
+
+html,
+body,
+#window {
+    height: 100%;
+    overflow: hidden;
+    width: 100%;
+}
+
+#window {
+    background-color: var(--window-bg2);
+    border-radius: 7px;
+}
+
+h1, h2 {
+    margin: 0;
+}
+
+h1, h2 {
+    font-weight: 600;
+}
+
+p, span {
+    font-weight: 400;
+}
+
+h1 {
+    font-size: 40px;
+    line-height: 52px;
+}
+
+h2 {
+    font-size: 28px;
+    line-height: 36px;
+}
+
+p, span {
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.input-txt-div {
+    border-radius: 3px;
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+    position: relative;
+    width: fit-content;
+}
+
+.input-txt {
+    border: 1px solid var(--input-txt-border);
+    border-radius: 4px;
+    font-size: 14px;
+    line-height: 20px;
+    outline: none;
+    padding: 4px 11px 6px;
+}
+
+.input-txt-bor-bot,
+.input-txt-bor-bot-sel {
+    bottom: 0;
+    position: absolute;
+}
+
+.input-txt-bor-bot {
+    background-color: var(--input-txt-border-bottom);
+    height: 1px;
+    width: 100%;
+}
+
+.input-txt-bor-bot-sel {
+    background-color: var(--input-txt-border-bottom-sel);
+    height: 2px;
+    width: 0;
+}
+
+.input-txt:focus ~ .input-txt-bor-bot-sel {
+    width: 100%;
+}
+
+.api-input {
+    align-items: center;
+    display: flex;
+}
+
+.api-input > span {
+    white-space: nowrap;
+}
+
+.api-input .input-txt-div,
+.api-input .input-txt {
+    width: 100%;
+}
